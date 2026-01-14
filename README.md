@@ -57,7 +57,7 @@ ViteDevProxy automatically configures YARP to:
 
 ## Requirements
 
-- .NET 9.0
+- .NET 10.0
 - Vite development server running (typically on port 5173)
 
 ## License
